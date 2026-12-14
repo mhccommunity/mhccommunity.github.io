@@ -125,6 +125,11 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink);fo
 .join .lede{color:#fff}
 .jg{display:grid;gap:28px;align-items:center}
 @media(min-width:900px){.jg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.slack{margin-top:24px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:20px}
+.slack b{font-size:20px;display:block;margin-bottom:4px}
+.slack p{margin:0 0 14px}
+.btn.sl{background:#fff;border-color:#fff;color:#0b1f33}
+.btn.sl:hover{background:#0b1f33;border-color:#0b1f33;color:#fff}
 form{display:grid;gap:12px;background:#fff;color:#111418;border-radius:16px;padding:22px}
 label{font-weight:700;font-size:14px;display:grid;gap:6px}
 input,select{font:inherit;font-size:16px;padding:10px 12px;border:2px solid #111418;border-radius:10px;background:#fff;color:#111418}
@@ -141,7 +146,7 @@ footer{border-top:1px solid var(--line)}
     <a class="l" href="#communaute">Communauté</a>
     <a class="l" href="#evenements">Événements</a>
     <a class="l" href="#membres">Membres</a>
-    <a class="btn" href="#rejoindre" style="min-height:40px">Rejoindre</a>
+    <a class="btn" href="https://app.slack.com/t/mhccommunity/join/KSm9LL6QG5V" target="_blank" rel="noopener" style="min-height:40px">Rejoindre le Slack</a>
   </nav>
 </header>
 
@@ -284,6 +289,11 @@ footer{border-top:1px solid var(--line)}
     <div>
       <h2>Rejoindre la communauté</h2>
       <p class="lede">L'adhésion est ouverte à toutes celles et ceux qui travaillent avec Azure, le cloud hybride ou Azure Local. Vous recevrez les invitations aux événements et l'appel à speakers.</p>
+      <div class="slack">
+        <b>Le Slack de la communauté</b>
+        <p>Pour échanger entre deux événements, poser vos questions et suivre l'organisation de la journée du 4 mars.</p>
+        <a class="btn sl" href="https://app.slack.com/t/mhccommunity/join/KSm9LL6QG5V" target="_blank" rel="noopener">Rejoindre le Slack</a>
+      </div>
     </div>
     <form id="f">
       <label for="nm">Nom<input id="nm" required autocomplete="name"></label>
